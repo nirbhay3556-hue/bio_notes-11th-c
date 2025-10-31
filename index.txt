@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Class 11 Biology Notes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #228b22;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #90ee90;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #006400;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+    }
+    .chapter {
+      background-color: #fff;
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+    }
+    footer {
+      background-color: #228b22;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Class 11 Biology Notes</h1>
+    <p>Simple and clear notes for students</p>
+  </header>
+
+  <nav>
+    <a href="#chapters">Chapters</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="chapters">
+    <h2>Chapters</h2>
+    <div class="chapter">Chapter 1: The Living World</div>
+    <div class="chapter">Chapter 2: Biological Classification</div>
+    <div class="chapter">Chapter 3: Plant Kingdom</div>
+    <div class="chapter">Chapter 4: Animal Kingdom</div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: nirbhay@example.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Biology Notes by Nirbhay</p>
+  </footer>
+</body>
+</html>
+
+
